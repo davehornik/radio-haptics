@@ -1,0 +1,14 @@
+{
+  "schema": "vise.mod_package.v1",
+  "author": "davehornik",
+  "target_build": "1.0.2.1",
+  "id": "radio-haptics",
+  "name": "RadioHaptics",
+  "version": "1.0.0",
+  "type": "plugin",
+  "vise_abi": "1.11",
+  "description": "The bass of the car radio in the haptics of your DualSense.",
+  "files": [
+    "plugins/RadioHaptics.asi"
+  ]
+}
