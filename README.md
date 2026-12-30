@@ -1,6 +1,6 @@
 # RadioHaptics
 
-![RadioHaptics](https://raw.githubusercontent.com/davehornik/radio-haptics/main/images/1-cover.jpg)
+![RadioHaptics](https://raw.githubusercontent.com/davehornik/radio-haptics/main/images/cover.png)
 
 Feel the car radio. The bass of whatever is playing goes into the haptics of your DualSense.
 
