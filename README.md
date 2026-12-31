@@ -1,5 +1,8 @@
 # RadioHaptics
 
+> [!IMPORTANT]
+> **This mod has moved to [davehornik/gtaVI-mods](https://github.com/davehornik/gtaVI-mods/tree/main/radio-haptics).** New versions, downloads and issues are there. This repository is archived and gets no more updates.
+
 ![RadioHaptics](https://raw.githubusercontent.com/davehornik/radio-haptics/main/images/cover.png)
 
 Feel the car radio. The bass of whatever is playing goes into the haptics of your DualSense.
